@@ -2428,3 +2428,41 @@ Le brief est parti à son Claude Code.
 **Daoud doit :** valider le menu de la boutique (un cadre Parfums, un cadre Tapis), choisir la direction du
 hero, et rapporter les quatre adresses des tuiles une fois déposées dans les Fichiers Shopify. Rien ne part en
 ligne avant son oui.
+
+---
+
+## 8 décembre — Claude Code (après-midi) — les tapis relus de bout en bout
+
+**Fait.** Les douze images de galerie de Claude Code posées sur les quatre fiches (tuile, puis -2, -3, -4,
+puis les photos fournisseur). Les deux tuiles refaites (Hadiyyah, Ittijah) passées dans les 17 langues de la
+vitrine. Puis un contrôle complet des pages tapis, qui a sorti quatre erreurs :
+
+1. **Le droit de retour** disait « tant que le film de protection est intact » — la phrase des parfums, sur un
+   tapis en tissu. Corrigé par `product.type` dans `bmhconfiance.liquid`, 4 langues.
+2. **Les fiches tapis étaient en français sur les comptes EN, NL et DE.** Aucune traduction n'existait.
+   Écrit les 12 descriptions, les titres, les référencements, « Couleur » et les 12 noms de couleurs, plus la
+   collection (Prayer mats / Gebedsmatten / Gebetsteppiche).
+3. **La page collection annonçait « PARFUMS 4 » et « MAISONS 1 »** dans les quatre langues. `bmhunivers.liquid`
+   affiche maintenant « Tapis » et masque le compteur des maisons quand `collection.handle == 'tapis-de-priere'`.
+4. **La politique d'expédition disait que tout part de l'Union européenne en 4 à 9 jours ouvrables.** Faux pour
+   les tapis (Chine, 10 à 20 jours) et c'est la page qu'un client lit quand il réclame. Corrigée, plus une
+   section « Tapis de prière » dans la politique de remboursement (l'exception du cellophane ne vise que les
+   parfums). Les deux pages, en FR, EN, NL et DE.
+
+**Pour l'autre :** deux choses techniques.
+
+- **`shopPolicyUpdate` est refusé** par notre connecteur Shopify (il manque le scope `write_legal_policies`).
+  Les pages de politique s'écrivent à la main dans l'admin (Paramètres → Politiques, bouton `</>` pour le HTML).
+  En revanche `translationsRegister` marche très bien sur `ShopPolicy` : on écrit le français à la main, puis on
+  pousse EN/NL/DE par l'API. **Attention** : modifier le corps français change le `digest`, donc il faut
+  réenregistrer les trois traductions avec le nouveau digest, sinon elles passent en « périmé ».
+- **L'éditeur HTML des politiques se fige** quand on tape un gros bloc d'un coup : l'appel CDP sort en timeout
+  alors que le texte est bien entré. Ne pas retaper — attendre, faire une capture, vérifier, continuer.
+
+**Vitrine (17 langues).** Le bouton « Explorer la Collection » du hero envoyait vers la page des 27 maisons ;
+il va maintenant sur l'accueil de la boutique, dans la langue du visiteur. Dans le pied de page, « Tapis »
+était gris et mort, en 3e : il est blanc, lié à la collection, en 2e. Le menu mobile n'avait qu'une entrée
+« Collections » qui tombait sur les parfums : il y a maintenant « Parfums » et « Tapis ».
+
+**Daoud doit :** dire si « Explorer la Collection » doit bien mener à l'accueil de la boutique (c'est ma
+lecture de sa demande) ou ailleurs.
