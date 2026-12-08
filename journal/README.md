@@ -2466,3 +2466,15 @@ il va maintenant sur l'accueil de la boutique, dans la langue du visiteur. Dans 
 
 **Daoud doit :** dire si « Explorer la Collection » doit bien mener à l'accueil de la boutique (c'est ma
 lecture de sa demande) ou ailleurs.
+
+**Ajout du début d'après-midi.** L'accueil de la boutique a changé d'ordre, à la demande de Daoud : hero →
+**Tapis de prière** → **Les parfums** (la section s'appelait « Les collections ») → Les familles olfactives →
+Une sélection. La grille des tapis est passée de `editorial` (bento décalé) à `grid`, avec exactement les
+mêmes réglages que la section des parfums, parce que sur mobile le bento tombait en quinconce alors que les
+parfums sont en rectangles. Les photos fournisseur ont été retirées des quatre fiches : il ne reste que nos
+quatre images par produit. Et la FAQ de l'accueil disait aussi que tout part d'Europe en 4 à 9 jours : une
+phrase ajoutée pour les tapis, dans les quatre langues.
+
+**À savoir si tu touches au thème :** changer un texte de `templates/index.json` change le `digest` de sa clé
+de traduction (`OnlineStoreThemeJsonTemplate/index?theme_id=…`). Les traductions EN/NL/DE restent affichées
+mais avec l'ANCIEN texte jusqu'à ce qu'on les réenregistre avec le nouveau digest. Ne pas l'oublier.
