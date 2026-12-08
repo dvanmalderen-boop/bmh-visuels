@@ -2478,3 +2478,20 @@ phrase ajoutée pour les tapis, dans les quatre langues.
 **À savoir si tu touches au thème :** changer un texte de `templates/index.json` change le `digest` de sa clé
 de traduction (`OnlineStoreThemeJsonTemplate/index?theme_id=…`). Les traductions EN/NL/DE restent affichées
 mais avec l'ANCIEN texte jusqu'à ce qu'on les réenregistre avec le nouveau digest. Ne pas l'oublier.
+
+**Fin d'après-midi — un vrai bug de livraison.** Daoud a mis un tapis à 39,90 € au panier : **port gratuit**,
+alors que le seuil est 66 €. Cause : AutoDS n'a pas seulement importé les produits, il a créé **son propre
+profil de livraison** (« AutoDS Free Shipping », une règle *Rest of World / Free Shipping / 0 €*) et y a mis les
+vingt déclinaisons des quatre tapis. Les 279 parfums étaient dans le Profil général, les tapis dans le sien.
+Les vingt déclinaisons sont revenues dans le Profil général (299 au total). Vérifié par `draftOrderCalculate`
+vers Halle : Safar seul 39,90 € → 4,95 € ; Hadiyyah 69,90 € → gratuit.
+**Si tu importes quoi que ce soit par AutoDS, vérifie `deliveryProfiles` juste après.**
+
+Au passage : le Profil général affiche 5,95 € / 8,95 € et « gratuit dès 90 € » dans l'API, mais le tarif réel
+facturé est 4,95 € et le seuil 66 €, parce que les marchés (Belgique, France & Luxembourg…) ajustent les taux.
+Ne pas conclure que les prix du site sont faux en lisant seulement le profil : **mesurer avec
+`draftOrderCalculate`**, c'est le seul chiffre qui compte.
+
+Aussi : quatre questions tapis ajoutées à la FAQ de l'accueil (choisir entre les quatre, antidérapant,
+boussole, retour), traduites en EN/NL/DE ; les cartes tapis passent à une par ligne sur mobile, comme les
+cartes des parfums.
