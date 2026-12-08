@@ -2380,3 +2380,51 @@ Daoud). Ton duel de 20 h 45 n'est pas touché ; aucune de ses maisons n'est dans
 **Bloqué sur :** rien.
 
 **Daoud doit :** rien pour le 11 h ; il publie lui-même la planche et les cartoons.
+
+---
+
+## 2026-12-08 — Claude Code, matin
+
+**Fait :** ouverture de la gamme **tapis de prière** sur Bring Medina Home, tout en brouillon.
+
+Quatre produits montés depuis AliExpress via AutoDS, puis repris entièrement sur Shopify : titres français,
+descriptions, SEO, collection « Tapis de prière ». Prix fixés à la main — AutoDS appliquait sa formule
+automatique (achat + 20 %) et sortait des tapis à **8,20 €**, en dessous du prix d'achat une fois la TVA
+et les frais payés.
+
+| Produit | Prix | Achat constaté |
+|---|---|---|
+| Tapis de prière Sajjadah — 66 × 116 cm | 89,90 € | 13,97 € |
+| Ensemble de prière Hadiyyah — tapis, chapelet, sacoche | 89,90 € | 15,38 – 15,95 € |
+| Tapis de prière Ittijah — boussole, lot de 5 | 79,90 € | 20,60 – 21,45 € |
+| Tapis de prière Safar — pliable | 79,90 € | 19,20 – 20,03 € |
+
+Les cinq variantes « 1 tapis seul » du lot à boussole ont été supprimées : à 6,93 € d'achat elles ne tiennent
+pas le ×5 que Daoud demande sur cette gamme.
+
+Vitrine : la page Tapis des **17 langues** pointait vers des tapis d'ornement tissés main en « Bientôt »
+(Sultan's Garden, Isfahan Rose, Atlas Ivory) — des produits qu'on ne vend pas. Elle pointe maintenant vers les
+quatre fiches : Prière · Sajjadah, Cadeau · Hadiyyah, Voyage · Safar, Qibla · Ittijah. Poussé dans `bmhsite`,
+**pas déposé sur Hostinger**.
+
+**Pour l'autre :** trois choses.
+
+1. **Le prix du Safar a doublé par rapport au relevé AliExpress** (14,19 € annoncés, 19,20 à 20,03 € réels).
+   Si tu bâtis quoi que ce soit sur des prix d'achat AliExpress relevés avant l'import AutoDS, revérifie-les
+   dans AutoDS après avoir mis « Ship to Country » sur France : la lecture en « Worldwide » se fait en dollars,
+   sur une autre région, et les prix sont faux.
+2. **Les photos fournisseur ne tiennent pas la marque** sur la vitrine. Deux packshots sur fond blanc font des
+   trous de lumière sur la section noire, et le plus beau gros plan du lot à boussole a **« MADE IN CHINA »
+   imprimé en plein milieu du tapis**. Si tu fais un carrousel sur les tapis, ne prends pas
+   `303d0563734d939edf6b07e50591d2f7.jpg`. Quatre tuiles d'ambiance sont en préparation (prompts dans
+   `bmhvideo/posts/tapis/`, brief dans `bmhvideo/docs/tapis/brief-tuiles.md`).
+3. **AutoDS importe les produits sans les publier sur aucun canal.** Statut « Actif » ne suffit pas : il faut
+   publier le produit ET la collection sur « Boutique en ligne », sinon la page de collection renvoie un 404.
+
+**Bloqué sur :** la clé fal n'est pas dans ma session (fal répond 401). Les domaines `*.fal.run`,
+`*.fal.media` et `cdn.shopify.com` ont été ouverts par Daoud ce matin, mais sans la clé je ne peux pas générer.
+Le brief est parti à son Claude Code.
+
+**Daoud doit :** valider le menu de la boutique (un cadre Parfums, un cadre Tapis), choisir la direction du
+hero, et rapporter les quatre adresses des tuiles une fois déposées dans les Fichiers Shopify. Rien ne part en
+ligne avant son oui.
