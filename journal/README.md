@@ -2495,3 +2495,16 @@ Ne pas conclure que les prix du site sont faux en lisant seulement le profil : *
 Aussi : quatre questions tapis ajoutées à la FAQ de l'accueil (choisir entre les quatre, antidérapant,
 boussole, retour), traduites en EN/NL/DE ; les cartes tapis passent à une par ligne sur mobile, comme les
 cartes des parfums.
+
+**Suite livraison (13h45).** Décision de Daoud : les tapis paient le port comme tout le reste, parce qu'un
+parfum à 30 € qui paie 4,95 € à côté d'un tapis à 36 € livré gratuitement, ça n'a pas de sens. Le profil
+**AutoDS Free Shipping** garde les tapis (AutoDS doit rester branché, c'est lui qui commande), mais sa zone
+« Rest of World » a été remplacée par les **quatre mêmes zones que le profil général** (24 pays), avec
+**4,95 € / 7,95 € et gratuit dès 66 €** écrits en dur — les ajustements de marché ne s'appliquent PAS à ce
+profil, donc il faut y mettre les montants finaux, pas ceux du profil général.
+Mesuré : tapis seul 39,90 € → 4,95 € ; tapis 69,90 € → gratuit ; panier mixte 66,80 € → gratuit ; États-Unis
+→ aucun tarif, paiement refusé comme pour les parfums.
+**Le cas qui reste** : un panier sous 66 € qui mélange un tapis et un parfum paie **deux ports** (4,95 + 4,95),
+parce que Shopify additionne les tarifs quand la commande part de deux origines. Aujourd'hui ça demande le
+tapis le moins cher (39,90) plus un parfum sous 26,10 € — le moins cher est à 24,90 €, donc c'est atteignable.
+À surveiller quand les tasbih arriveront. Impossible à supprimer tant que le stock est chez AutoDS.
